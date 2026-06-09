@@ -2,7 +2,6 @@
 
 A complete movie recommendation system built with Python, featuring two recommendation algorithms, an interactive web UI, and a full Jupyter notebook walkthrough.
 
-![Movie Recommender Screenshot](https://via.placeholder.com/800x400?text=Movie+Recommender+Screenshot)
 
 ---
 
@@ -22,8 +21,6 @@ python train.py
 # 4. Launch the web UI
 streamlit run app.py
 
-# 5. (Optional) Open the Jupyter notebook
-jupyter notebook notebook.ipynb
 ```
 
 ---
@@ -55,7 +52,6 @@ movie-recommender/
 │   └── utils.py                 # Shared helpers (Bayesian avg, genre parser)
 ├── app.py                       # Streamlit web UI (4 tabs)
 ├── train.py                     # One-shot training script
-├── notebook.ipynb               # End-to-end Jupyter walkthrough
 ├── requirements.txt             # Python dependencies
 └── README.md                    # This file
 ```
@@ -70,7 +66,6 @@ movie-recommender/
 | 🎯 **Personalised Recommendations** | Top-n picks for any user via Item-CF or SVD |
 | 🔍 **Similar Movies** | Find movies like one you love, with similarity scores |
 | 📊 **Dataset Explorer** | Interactive charts: rating distribution, genre analysis, user activity |
-| 📓 **Jupyter Notebook** | Full walkthrough with EDA, model training, and evaluation |
 
 ---
 
@@ -97,10 +92,4 @@ This project uses the [MovieLens 100K](https://grouplens.org/datasets/movielens/
 - **scikit-surprise** — SVD matrix factorisation
 - **Streamlit** — interactive web UI
 - **Matplotlib** & **Seaborn** — visualisations
-- **Jupyter** — notebook walkthrough
 
----
-
-## 📝 License
-
-This project is for educational purposes. The MovieLens dataset is provided by GroupLens Research under their [terms of use](https://grouplens.org/datasets/movielens/).
